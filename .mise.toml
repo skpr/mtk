@@ -3,8 +3,8 @@ go = "1.26"
 node = "24.22"
 pnpm = "10.34"
 "go:github.com/daixiang0/gci" = "latest"
-"ubi:golangci/golangci-lint" = "2.15"
-"ubi:goreleaser/goreleaser" = "2.20"
+"github:golangci/golangci-lint" = "2.15"
+"github:goreleaser/goreleaser" = "2.20"
 
 [tasks.vendor]
 description = "Vendor resets the main module's vendor directory to include all packages needed to build the application"
