@@ -3,7 +3,7 @@ go = "1.26"
 node = "24.22"
 pnpm = "10.34"
 "go:github.com/daixiang0/gci" = "latest"
-golangci-lint = "2.12"
+golangci-lint = "2.15"
 goreleaser = "2.20"
 
 [tasks.vendor]
