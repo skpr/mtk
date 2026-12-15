@@ -20,3 +20,19 @@ func GetIntWithFallback(value int, keys ...string) int {
 
 	return value
 }
+
+// GetInt32WithFallback returns the value of the environment variable as an int32 with a fallback if not found.
+func GetInt32WithFallback(value int32, keys ...string) int32 {
+	for _, key := range keys {
+		if value, ok := os.LookupEnv(key); ok {
+			v, err := strconv.ParseInt(value, 10, 32)
+			if err != nil {
+				panic(err)
+			}
+
+			return int32(v)
+		}
+	}
+
+	return value
+}
